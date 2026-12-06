@@ -110,10 +110,12 @@ p.first{font-size:1.18rem;line-height:1.5}
 .btn.solid{background:var(--ink);color:var(--paper)}
 .btn.solid:hover{background:var(--accent);border-color:var(--accent)}
 
-.video{position:relative;aspect-ratio:16/9;max-width:100%;background:var(--ink);color:var(--paper);display:flex;align-items:flex-end;padding:1rem;text-decoration:none;border-radius:2px;overflow:hidden}
-.video:hover{color:var(--paper)}
-.video .play{position:absolute;inset:0;margin:auto;width:4rem;height:4rem;border-radius:50%;border:2px solid var(--paper);display:grid;place-items:center}
-.video .play::after{content:"";border-left:1.1rem solid var(--paper);border-top:.7rem solid transparent;border-bottom:.7rem solid transparent;margin-left:.3rem}
+.video{position:relative;aspect-ratio:16/9;max-width:100%;background:#151714;color:#fff;display:flex;align-items:flex-end;padding:1rem;text-decoration:none;border-radius:2px;overflow:hidden}
+.video::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.7),rgba(0,0,0,.1) 55%),var(--thumb,none) center/cover no-repeat;filter:grayscale(1)}
+.video.on::before{display:none}
+.video:hover{color:#fff}
+.video .play{position:absolute;inset:0;margin:auto;width:4rem;height:4rem;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.25);display:grid;place-items:center}
+.video .play::after{content:"";border-left:1.1rem solid #fff;border-top:.7rem solid transparent;border-bottom:.7rem solid transparent;margin-left:.3rem}
 .video span{font-size:.88rem;line-height:1.35;position:relative}
 .video iframe{border:0;width:100%;height:100%;display:block}
 .video.on{padding:0}
@@ -225,7 +227,7 @@ footer.site .muted{color:var(--muted)}
     <div class="body">
       <div class="now-grid">
         <article class="release">
-          <a class="video" data-yt="caZ9ABX80NY" href="https://www.youtube.com/watch?v=caZ9ABX80NY" target="_blank" rel="noopener" data-umami-event="Udgående link" data-umami-event-url="https://www.youtube.com/watch?v=caZ9ABX80NY">
+          <a class="video" data-yt="caZ9ABX80NY" style="--thumb:url(https://i.ytimg.com/vi/caZ9ABX80NY/hqdefault.jpg)" href="https://www.youtube.com/watch?v=caZ9ABX80NY" target="_blank" rel="noopener" data-umami-event="Udgående link" data-umami-event-url="https://www.youtube.com/watch?v=caZ9ABX80NY">
             <span class="play" aria-hidden="true"></span>
             <span>Drengens Sang (Live from Studio Vildnis)</span>
           </a>
@@ -236,7 +238,7 @@ footer.site .muted{color:var(--muted)}
           <div class="btns"><a class="btn" href="https://marcfacchini.bandcamp.com/album/uden-titel" target="_blank" rel="noopener" data-umami-event="Udgående link" data-umami-event-url="https://marcfacchini.bandcamp.com/album/uden-titel">Listen and buy on Bandcamp</a></div>
         </article>
         <article class="release">
-          <a class="video" data-yt="BgqIsavTr3g" href="https://www.youtube.com/watch?v=BgqIsavTr3g" target="_blank" rel="noopener" data-umami-event="Udgående link" data-umami-event-url="https://www.youtube.com/watch?v=BgqIsavTr3g">
+          <a class="video" data-yt="BgqIsavTr3g" style="--thumb:url(https://i.ytimg.com/vi/BgqIsavTr3g/hqdefault.jpg)" href="https://www.youtube.com/watch?v=BgqIsavTr3g" target="_blank" rel="noopener" data-umami-event="Udgående link" data-umami-event-url="https://www.youtube.com/watch?v=BgqIsavTr3g">
             <span class="play" aria-hidden="true"></span>
             <span>Sig Det Som Det Er</span>
           </a>
